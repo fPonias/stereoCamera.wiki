@@ -12,5 +12,5 @@ libjpeg copyright (C) 1991-2018, Thomas G. Lane, Guido Vollbeding.  Obtainable [
 
 ### Legalese
 [EULA](EULA)
-[privacy](Privacy Policy)
+[Privacy Policy](Privacy Policy)
 
