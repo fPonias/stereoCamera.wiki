@@ -13,4 +13,5 @@ libjpeg copyright (C) 1991-2018, Thomas G. Lane, Guido Vollbeding.  Obtainable [
 ### Legalese
 [EULA](EULA)
 
-[Privacy-Policy](Privacy Policy)
+[Privacy Policy](https://github.com/fPonias/stereoCamera/wiki/Privacy-Policy)
+
